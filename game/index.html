@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Courier — Sky Rings over Kestrel Bay</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+
+<div id="overlay">
+  <div id="panel">
+    <div id="kicker">KESTREL BAY AIR MAIL · DUSK RUN</div>
+    <h1>Aurora Courier</h1>
+    <p class="sub">Eight gold sky rings around the island, then bring the little
+    courier home onto runway 36 before dark. Centre hits score most; a smooth,
+    slow touchdown seals the run.</p>
+    <div class="controls">
+      <div><kbd>Mouse</kbd> steer</div>
+      <div><kbd>W</kbd><kbd>S</kbd> pitch</div>
+      <div><kbd>A</kbd><kbd>D</kbd> bank</div>
+      <div><kbd>Q</kbd><kbd>E</kbd> rudder</div>
+      <div><kbd>Shift</kbd><kbd>Ctrl</kbd> throttle</div>
+      <div><kbd>F</kbd> flaps · <kbd>G</kbd> gear</div>
+      <div><kbd>C</kbd> camera</div>
+      <div><kbd>Space</kbd> brake</div>
+      <div><kbd>P</kbd> pause · <kbd>M</kbd> sound</div>
+    </div>
+    <button id="start">Take off</button>
+    <p class="tip">Tip: bank into turns, ease the throttle back on final,
+    drop flaps and gear, and aim for the piano keys.</p>
+  </div>
+</div>
+
+<div id="endcard" hidden>
+  <div id="panel">
+    <div id="endkicker">RUN COMPLETE</div>
+    <h1 id="endtitle">Delivered!</h1>
+    <p class="sub" id="endtext"></p>
+    <div id="endstats"></div>
+    <button id="again">Fly again</button>
+  </div>
+</div>
+
+<div id="paused" hidden>Paused — press P to resume</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
